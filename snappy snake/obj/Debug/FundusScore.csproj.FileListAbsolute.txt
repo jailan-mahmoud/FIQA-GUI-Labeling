@@ -44,3 +44,14 @@ C:\Users\lenovo\OneDrive\Documents\FundusScoringforJournal\snappy snake\obj\Debu
 C:\Users\lenovo\OneDrive\Documents\FundusScoringforJournal\snappy snake\obj\Debug\FundusScore.csproj.CoreCompileInputs.cache
 C:\Users\lenovo\OneDrive\Documents\FundusScoringforJournal\snappy snake\obj\Debug\WirelessT1.exe
 C:\Users\lenovo\OneDrive\Documents\FundusScoringforJournal\snappy snake\obj\Debug\WirelessT1.pdb
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\bin\Debug\WirelessT1.exe.config
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\bin\Debug\WirelessT1.exe
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\bin\Debug\WirelessT1.pdb
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\FundusScore.csproj.AssemblyReference.cache
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\FundusScore.csproj.SuggestedBindingRedirects.cache
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\FundusScore.MainForm.resources
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\WirelessT1.Properties.Resources.resources
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\FundusScore.csproj.GenerateResource.cache
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\FundusScore.csproj.CoreCompileInputs.cache
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\WirelessT1.exe
+D:\Education\2. Master's Degree\Thesis\Fundus Image Quality Assessment\Code\FIQA-GUI-Labeling\snappy snake\obj\Debug\WirelessT1.pdb
